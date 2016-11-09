@@ -5,3 +5,4 @@
 3. [Speakers](https://github.com/code4lib/2017.code4lib.org/wiki/Speakers)
 4. [Conference Schedule](https://github.com/code4lib/2017.code4lib.org/wiki/Conference-Schedule)
 5. [CSS](https://github.com/code4lib/2017.code4lib.org/wiki/CSS)
+6. [Clean Slate](https://github.com/code4lib/2017.code4lib.org/wiki/Clean-Slate)
