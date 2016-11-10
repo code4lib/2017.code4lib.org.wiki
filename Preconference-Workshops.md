@@ -30,9 +30,10 @@ In `_data/conf`:
 4. You may need to edit the `workshops/proposed-workshops.html` template file to account for form column changes or additional data. Or, design it however you want!
 
 # 3. Open Proposal Voting
-In `_data/conf`:
-1. add the voting url `workshop-voting-link`
-2. change `toggles.vote-shop` to true
+1. Have all the entries entered into diebold-a-tron **(need documentation on how to do this)**
+2. In `_data/conf`:
+  * add the voting url `workshop-voting-link`
+  * change `toggles.vote-shop` to true
 
 # 4. Publish Selected Workshops
 **Coming Soon...**
